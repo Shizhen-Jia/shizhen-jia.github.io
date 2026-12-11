@@ -20,7 +20,7 @@ import OutdoorGallery from "../components/OutdoorGallery.astro";
           <div class="social-links"><a href="https://scholar.google.com/citations?user=CzlkP7PJ-SsC&hl=en" target="_blank" rel="noopener">Google Scholar ↗</a><a href="https://github.com/Shizhen-Jia" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/shizhen-jia-532491287/" target="_blank" rel="noopener">LinkedIn ↗</a></div>
         </div>
         <aside class="portrait-panel" aria-label="Shizhen Jia profile">
-          <div class="portrait-frame"><img src="/img/head.jpg" alt="Shizhen Jia" width="420" height="500" fetchpriority="high" /></div>
+          <div class="portrait-frame"><img src="/img/head.jpg" alt="Shizhen Jia" width="1254" height="1254" fetchpriority="high" /></div>
           <div class="portrait-caption"><span class="status-dot" aria-hidden="true"></span><span>Ph.D. Candidate<br /><small>New York, United States</small></span></div>
           <a class="nyu-wordmark" href="https://wireless.engineering.nyu.edu/" target="_blank" rel="noopener"><img src="/img/logos/nyu-wireless.png" alt="NYU WIRELESS" width="421" height="107" /></a>
         </aside>
@@ -95,7 +95,7 @@ import OutdoorGallery from "../components/OutdoorGallery.astro";
     .portrait-panel { width: min(100%,350px); justify-self: center; position: relative; padding: 14px; border: 1px solid var(--border-strong); border-radius: 24px; background: linear-gradient(145deg,var(--surface-raised),var(--surface-soft)); }
     .portrait-panel::before { content: ""; position: absolute; inset: -15px 14px 24px -15px; border: 1px solid var(--border); border-radius: 28px; z-index: -1; }
     .portrait-frame { overflow: hidden; border-radius: 15px; background: #dedbea; }
-    .portrait-frame img { width: 100%; height: 330px; object-fit: cover; object-position: center 35%; }
+    .portrait-frame img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
     .portrait-caption { display: flex; align-items: center; gap: 12px; padding: 20px 8px 15px; font-size: 14px; font-weight: 600; line-height: 1.5; }
     .portrait-caption small { color: var(--soft); font-size: 12px; font-weight: 400; }
     .status-dot { width: 8px; height: 8px; flex: 0 0 8px; background: var(--accent); border-radius: 50%; box-shadow: 0 0 0 4px var(--hover); }
@@ -125,7 +125,6 @@ import OutdoorGallery from "../components/OutdoorGallery.astro";
     @media(max-width:760px) {
       .home-hero { grid-template-columns: 1fr; gap: 40px; padding: 45px 0; }
       .portrait-panel { width: 290px; }
-      .portrait-frame img { height: 275px; }
       .hero-copy h1 { font-size: 62px; }
       .background-grid { grid-template-columns: 1fr; padding-block: 40px; gap: 45px; }
       .education-panel { border: 0; padding: 0; }
